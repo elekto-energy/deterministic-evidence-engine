@@ -1,0 +1,23 @@
+{
+  "name": "deterministic-evidence-engine",
+  "version": "0.1.0",
+  "description": "A corpus-verified, deterministic evidence engine for structured research signal analysis",
+  "main": "src/scoring.js",
+  "scripts": {
+    "test": "node test/scoring.test.js"
+  },
+  "keywords": [
+    "deterministic",
+    "evidence",
+    "merkle",
+    "verification",
+    "research",
+    "pubmed"
+  ],
+  "author": "Joakim Eklund <joakim@organiq.se>",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/elekto-energy/deterministic-evidence-engine"
+  }
+}
