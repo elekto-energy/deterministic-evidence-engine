@@ -8,7 +8,7 @@ Hash-verifiable outputs. No generative inference. No embeddings. No RAG.
 > **Reference implementation.** This repository demonstrates the architecture and
 > deterministic principles of the engine. Scoring weights, detection thresholds,
 > and domain configurations shown here are reference values for illustration.
-> Production configurations differ.
+> Production configurations, corpus data, and proprietary signal tuning are not included in this repository.
 
 ---
 
@@ -35,7 +35,7 @@ Evidence scores (0–100) are computed across eight weighted dimensions:
 
 Formula: `Score = Σ(dimension × weight) / max_positive − penalties`
 
-All weights are versioned and locked per corpus snapshot. Reference weights are provided in `src/scoring.js`; production configurations differ.
+All weights are versioned and locked per corpus snapshot. Reference weights are provided in `src/scoring.js`; Production configurations, corpus data, and proprietary signal tuning are not included in this repository.
 
 ---
 
@@ -131,7 +131,7 @@ Identifies research gaps through five deterministic pattern detectors:
 | Safety-Cleared Repurposing | Known safety profile + multiple off-label research domains |
 | Multi-Species Convergence | Lifespan extension reproduced across multiple model organism species |
 
-All thresholds are versioned and locked. Reference thresholds are provided in `src/whitespace.js`; production configurations differ.
+All thresholds are versioned and locked. Reference thresholds are provided in `src/whitespace.js`; Production configurations, corpus data, and proprietary signal tuning are not included in this repository.
 
 ### Compare Engine
 
@@ -229,3 +229,4 @@ Apache 2.0
 ---
 
 **Organiq Sweden AB** — Stockholm, 2026
+
